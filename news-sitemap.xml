@@ -56,15 +56,4 @@
       <news:title>Employee vs Contractor: US Business Compliance Guide</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/11/first-home-super-saver-scheme.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T21:21:55.000Z</news:publication_date>
-      <news:title>First Home Super Saver Scheme: Australian Deposit Guide</news:title>
-    </news:news>
-  </url>
 </urlset>
