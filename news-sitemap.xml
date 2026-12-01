@@ -89,15 +89,4 @@
       <news:title>Digital ID Australia: How myID Technology Protects You</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/11/tfsa-vs-rrsp-how-to-choose-best.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T01:24:49.000Z</news:publication_date>
-      <news:title>TFSA vs RRSP: How to Choose the Best Canadian Account</news:title>
-    </news:news>
-  </url>
 </urlset>
