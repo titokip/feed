@@ -45,15 +45,4 @@
       <news:title>FHSA Canada: How the First Home Savings Account Works</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/12/enterprise-investment-scheme-uk-startup.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T22:22:57.000Z</news:publication_date>
-      <news:title>Enterprise Investment Scheme: UK Startup Funding Guide</news:title>
-    </news:news>
-  </url>
 </urlset>
