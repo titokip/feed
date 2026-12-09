@@ -67,15 +67,4 @@
       <news:title>Broadband Social Tariffs UK: How to Qualify and Apply</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/12/canada-small-business-financing-program.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T01:24:55.000Z</news:publication_date>
-      <news:title>Canada Small Business Financing Program: How CSBFP Works</news:title>
-    </news:news>
-  </url>
 </urlset>
