@@ -78,15 +78,4 @@
       <news:title>Canada Small Business Financing Program: How CSBFP Works</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/12/uk-state-pension-how-to-fill-national.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:54:27.000Z</news:publication_date>
-      <news:title>UK State Pension: How to Fill National Insurance Gaps</news:title>
-    </news:news>
-  </url>
 </urlset>
