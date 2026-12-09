@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
  xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.fastnews.news/2026/12/529-college-savings-plans-rules-and.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>FastNews</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T22:22:45.000Z</news:publication_date>
+      <news:title>529 College Savings Plans: Rules and Limits for US Savers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.fastnews.news/2026/12/superannuation-contribution-caps.html</loc>
     <news:news>
       <news:publication>
@@ -76,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T23:24:02.000Z</news:publication_date>
       <news:title>Lenders Mortgage Insurance: Australian Homebuyer Guide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.fastnews.news/2026/12/broadband-social-tariffs-uk-how-to.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>FastNews</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:22:15.000Z</news:publication_date>
-      <news:title>Broadband Social Tariffs UK: How to Qualify and Apply</news:title>
     </news:news>
   </url>
 </urlset>
